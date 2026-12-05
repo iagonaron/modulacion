@@ -54,3 +54,4 @@ El index.html de siempre (el portal antiguo) no se toca: lo nuevo va en prueba.h
   OJO: la subida desde Chrome añade metadatos C2PA a imágenes, audio y vídeo (los ficheros pesan algo más); se comprobó que todo se descodifica bien.
   DESHACER: borrar prueba.html, s1/ y s2/ (el index.html de siempre no se tocó), o volver a 656d89b. Copia local: Dropbox APPs/LMATHOME GP (github lmpro)/subidas de Claude/1-nov-2026-modulacion/
   Solo los ve Protester (entrada u8 en PRUEBAS de lmpro, con «?»). Los vídeos de más de 9 MB van partidos (.1, .2) y la página los junta.
+- 5-dic-2026 08:26 · HECHO · Claude (conversación SEGURIDAD de Iago) · aviso de errores (Sentry): ya no manda el identificador de la cuenta ni lo que venga tras «?» en las direcciones (decisión 68 de SEGURIDAD-DATOS-DIC-2026/DECISIONES.md). Solo cambia el bloque beforeSend. Deshacer: git revert de este commit.
